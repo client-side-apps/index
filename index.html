@@ -18,7 +18,9 @@
       background-image: linear-gradient(to bottom, #e0ffff, #cce0ff);
       background-size: cover;
       background-position: center;
-      height: 100%;
+      min-height: 100%;
+      box-sizing: border-box;
+      padding: 32px 24px;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -28,7 +30,10 @@
       list-style-type: none;
       padding: 0;
       margin: 0;
+      max-width: 720px;
       display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       gap: 40px;
     }
 
@@ -36,7 +41,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      width: 80px;
+      width: 88px;
       text-decoration: none;
       transition: transform 0.2s ease;
     }
@@ -49,12 +54,34 @@
     .icon {
       width: 60px;
       height: 60px;
+      object-fit: contain;
+    }
+
+    .icon-fallback {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      background-color: rgba(255, 255, 255, 0.75);
+      color: #1f2937;
+      font-size: 20px;
+      font-weight: 600;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
     }
 
     .app-name {
       margin-top: 8px;
       color: #000000;
       font-size: 12px;
+      text-align: center;
+    }
+
+    .app-subtitle {
+      margin-top: 2px;
+      color: #4b5563;
+      font-size: 10px;
+      line-height: 1.2;
+      text-align: center;
     }
   </style>
 </head>
@@ -70,13 +97,13 @@
       </li>
       <li>
         <a href="https://csv-to-sheet.client-side.app/" class="app-icon">
-          <img src="https://csv-to-sheet.client-side.app/icons/icon.svg" alt="Messages" class="icon">
+          <img src="https://csv-to-sheet.client-side.app/icons/icon.svg" alt="CSV to Sheet" class="icon">
           <span class="app-name">CSV to Sheet</span>
         </a>
       </li>
       <li>
         <a href="https://audio-to-video.client-side.app/" class="app-icon">
-          <img src="https://audio-to-video.client-side.app/icons/icon.svg" alt="Maps" class="icon">
+          <img src="https://audio-to-video.client-side.app/icons/icon.svg" alt="Audio to Video" class="icon">
           <span class="app-name">Audio to Video</span>
         </a>
       </li>
@@ -87,13 +114,51 @@
         </a>
       </li>
       <li>
-        <a href="https://color-picker.client-side.app/">
-          <span class="app-name">Color picker</span>
+        <a href="https://color-picker.client-side.app/" class="app-icon">
+          <span class="icon icon-fallback" aria-hidden="true">CP</span>
+          <span class="app-name">Color Picker</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://soundboard-maker.client-side.app/" class="app-icon">
+          <span class="icon icon-fallback" aria-hidden="true">SM</span>
+          <span class="app-name">Soundboard Maker</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://notes.client-side.app/" class="app-icon">
+          <img src="https://notes.client-side.app/icon.svg" alt="Notes" class="icon">
+          <span class="app-name">Notes</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://blender.client-side.app/" class="app-icon">
+          <span class="icon icon-fallback" aria-hidden="true">BW</span>
+          <span class="app-name">BlendWeb</span>
+          <span class="app-subtitle">Port of Blender</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://inkscape.client-side.app/" class="app-icon">
+          <img src="https://inkscape.client-side.app/icon.svg" alt="Inkweb" class="icon">
+          <span class="app-name">Inkweb</span>
+          <span class="app-subtitle">Port of Inkscape</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://trenchbroom.client-side.app/" class="app-icon">
+          <img src="https://trenchbroom.client-side.app/icon-192.png" alt="TrenchBroom" class="icon">
+          <span class="app-name">TrenchBroom</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://stereo-viewer.com/" class="app-icon">
+          <img src="https://stereo-viewer.com/icons/icon.svg" alt="Stereo Viewer" class="icon">
+          <span class="app-name">Stereo Viewer</span>
         </a>
       </li>
     </ol>
   </div>
 </body>
-
 
 </html>
