@@ -38,7 +38,7 @@ For each included repository:
    - Derive a concise, human-readable name from the app's `<title>`, web manifest `name`, or repository name (dropping redundant suffixes like `-web` or `client-side converter`, e.g., `PDF to SVG`, `Color Picker`, `Soundboard Maker`, `TrenchBroom`).
    - Preserve established port names (such as `BlendWeb` for `blender-web` and `Inkweb` for `inkscape-web`) and include a subtitle indicating the upstream app they are a port of (`Port of Blender`, `Port of Inkscape`).
 3. **Icon** (for `index.html`):
-   - Inspect the live app's `<link rel="icon">` / `<link rel="apple-touch-icon">` tags and common paths (`/icons/icon.svg`, `/icon.svg`, `/icon-192.png`, `/favicon.png`), verifying the URL returns HTTP 200.
+   - Inspect the live app's `<link rel="icon">` / `<link rel="apple-touch-icon">` tags and common paths (`/icons/icon.svg`, `/icon.svg`, `/favicon.svg`, `/icon-192.png`, `/favicon.png`), verifying the URL returns HTTP 200.
    - Prefer SVG icons when available; otherwise use a crisp PNG icon (`icon-192.png`, `favicon.png`).
    - If the app has no working hosted icon, use `<span class="icon icon-fallback" aria-hidden="true">…</span>` with short initials instead of a broken `<img>`.
 
